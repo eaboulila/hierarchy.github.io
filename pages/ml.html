@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1b">
+  <meta name="description" content="شرح التعلم الآلي بإشراف وبدون إشراف، وخطوات تدريب نموذج تصنيف البريد المزعج وجودة البيانات ومقاييس التقييم.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <title>التعلم الآلي ML | AI Hierarchy</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page-id="ml">
+<a class="skip-link" href="#main-content">تجاوز إلى المحتوى</a>
+<div class="progress-track" aria-hidden="true"><span data-reading-progress></span></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="AI Hierarchy — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(-35 12 12)"/><path d="M12 2.5v2M12 19.5v2"/></svg></span>
+      <span>AI HIERARCHY<small>EXPLORE THE AI ECOSYSTEM</small></span>
+    </a>
+    <nav class="main-nav" data-nav aria-label="التنقل الرئيسي"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="فتح البحث" title="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="تغيير المظهر"></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav data-nav aria-label="التنقل على الهاتف"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+</header>
+<div class="search-panel" data-search-panel aria-hidden="true" role="dialog" aria-modal="true" aria-label="البحث في الموقع">
+  <div class="search-box">
+    <div class="interactive-head"><h3>ابحث داخل المشروع</h3><button class="icon-btn" type="button" data-search-close aria-label="إغلاق البحث">×</button></div>
+    <label class="field-label" for="site-search">اكتب اسم الموضوع أو المصطلح</label>
+    <input class="search-input" id="site-search" type="search" placeholder="مثل: التعلم الآلي، الهلوسة، الشبكات العصبية" data-search-input autocomplete="off">
+    <div class="search-results" data-search-results></div>
+    <p class="small-note">اختصار لوحة المفاتيح: Ctrl أو ⌘ + K</p>
+  </div>
+</div>
+<main id="main-content" class="container page-shell">
+
+<nav class="breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span>／</span><strong>ML</strong></nav>
+<header class="page-hero"><span class="eyebrow">MACHINE LEARNING • SUPERVISED LEARNING</span><h1>التعلم الآلي: <span class="gradient-text">دع البيانات تكشف الأنماط</span></h1><p class="lead">بدل أن يكتب المبرمج كل قاعدة يدويًا، يجهز أمثلة وبيانات مناسبة، ويختار خوارزمية تتعلم العلاقة بين خصائص الرسالة وتصنيفها.</p><div class="meta-row"><span class="pill primary">ML</span><span class="pill">Supervised Learning</span><span class="pill">Data Quality</span></div></header>
+
+<section class="content-section"><span class="kicker">01 / WHAT IS ML?</span><h2>ما التعلم الآلي؟</h2><p>التعلم الآلي (Machine Learning — ML) فرع من الذكاء الاصطناعي يطور خوارزميات تستفيد من البيانات لاكتشاف أنماط أو علاقات تساعدها في تنفيذ مهام مثل التصنيف والتنبؤ. دور المبرمج لا يختفي؛ بل يتركز بدرجة أكبر في صياغة المهمة، وتجهيز البيانات، واختيار النموذج، وتدريبه وتقييمه ومراقبته.</p><div class="callout"><span class="symbol">i</span><p><strong>الفرق في المدخل الأساسي:</strong> في المثال التقليدي يكتب المبرمج قواعد القرار. في التعلم الآلي بإشراف يوفّر أمثلة ذات تسميات، وتتعلم الخوارزمية معاملات النموذج من هذه الأمثلة.</p></div></section>
+
+<section class="content-section"><span class="kicker">02 / LEARNING TYPES</span><h2>التعلم بإشراف وبدون إشراف</h2><div class="grid two"><article class="card"><div class="card-icon blue">✓</div><h3>Supervised Learning — بإشراف</h3><p>يتعلم النموذج من أمثلة تحتوي على مدخلات وإجابات صحيحة معروفة (Labels). في تصنيف البريد نعرض رسائل موسومة «Spam» أو «Not Spam»، ثم نستخدم النموذج لتوقع تصنيف رسالة جديدة.</p><div class="tag-row spaced"><span class="pill">بيانات + تسميات</span><span class="pill">Classification</span></div></article><article class="card"><div class="card-icon mint">◎</div><h3>Unsupervised Learning — بدون إشراف</h3><p>يبحث النموذج عن بنية أو مجموعات أو أنماط في بيانات لا تحمل تسميات هدف جاهزة. مثل تجميع الرسائل المتشابهة إلى مجموعات قد تساعد المحلل على اكتشاف أنماط جديدة.</p><div class="tag-row spaced"><span class="pill">بيانات بلا Labels</span><span class="pill">Clustering</span></div></article></div></section>
+
+<section class="content-section"><span class="kicker">03 / TRAINING PIPELINE</span><h2>كيف ندرّب مصنف البريد المزعج؟</h2><p>هذه دورة عمل مبسطة لمشروع تعلم آلي بإشراف. جودة كل مرحلة تؤثر في المرحلة التالية.</p><div class="steps"><article class="step"><h4>جمع البيانات</h4><p>رسائل متنوعة تمثل البريد المزعج والسليم مع مراعاة الخصوصية.</p></article><article class="step"><h4>التسمية</h4><p>وضع Spam أو Not Spam وفق تعريفات واضحة ومراجعة أخطاء الوسم.</p></article><article class="step"><h4>التجهيز</h4><p>تنظيف النص، إزالة التكرارات، وتحويله إلى خصائص رقمية.</p></article><article class="step"><h4>تقسيم البيانات</h4><p>فصل التدريب والتحقق والاختبار لمنع تقييم النموذج على ما حفظه.</p></article><article class="step"><h4>التدريب</h4><p>اختيار خوارزمية وضبطها لتتعلم من أمثلة التدريب.</p></article><article class="step"><h4>التقييم</h4><p>قياس الأداء على بيانات لم تستخدم في التدريب.</p></article><article class="step"><h4>النشر</h4><p>استخدام النموذج لتصنيف رسائل جديدة في بيئة التشغيل.</p></article><article class="step"><h4>المراقبة</h4><p>متابعة الأخطاء وتغير أنماط الرسائل وإعادة التدريب عند الحاجة.</p></article></div></section>
+
+<section class="content-section"><span class="kicker">04 / DATA REPRESENTATION</span><h2>كيف تتحول الرسالة إلى بيانات يتعامل معها النموذج؟</h2><p>الخوارزميات لا تفهم النص بالطريقة البشرية مباشرة. لذلك نحتاج إلى تمثيل رقمي للرسائل، مثل عدد مرات ظهور كلمات معينة أو تمثيل TF-IDF الذي يوازن بين شيوع الكلمة في الرسالة وشيوعها في مجموعة الرسائل.</p><div class="flow"><div class="flow-node">نص البريد<small>“Claim your offer”</small></div><span class="flow-arrow">←</span><div class="flow-node">تنظيف وتجهيز<small>Tokenization</small></div><span class="flow-arrow">←</span><div class="flow-node">خصائص رقمية<small>Bag of Words / TF-IDF</small></div><span class="flow-arrow">←</span><div class="flow-node">مصنف ML<small>يتعلم من الأمثلة</small></div></div><p class="small-note spaced">هذه أمثلة على أساليب تمثيل النصوص. توجد أساليب أخرى أكثر تقدمًا، ومنها Embeddings التي تستخدمها نماذج تعلم عميق كثيرة.</p></section>
+
+<section class="content-section"><span class="kicker">05 / DATA QUALITY</span><h2>لماذا تؤثر جودة البيانات في دقة التصنيف؟</h2><div class="grid three"><article class="card"><h3>Labels خاطئة</h3><p>إذا وُسمت رسالة سليمة على أنها مزعجة، فقد يتعلم النموذج ارتباطات غير صحيحة.</p></article><article class="card"><h3>بيانات غير ممثلة</h3><p>إذا كانت أمثلة التدريب لا تشبه الرسائل التي سيواجهها النظام، قد يتراجع أداؤه في الواقع.</p></article><article class="card"><h3>تكرار وتسرب</h3><p>وجود نسخ متشابهة في التدريب والاختبار قد يعطي تقييمًا متفائلًا وغير واقعي.</p></article><article class="card"><h3>عدم توازن الفئات</h3><p>هيمنة فئة واحدة قد تجعل Accuracy مضللة؛ فالنموذج قد يصيب الأغلبية ويتجاهل الأقلية.</p></article><article class="card"><h3>بيانات قديمة</h3><p>أساليب التصيد تتغير؛ لذلك قد لا تمثل البيانات القديمة الأنماط الحديثة.</p></article><article class="card"><h3>خصوصية المستخدم</h3><p>يجب تقليل البيانات الحساسة وإخفاء الهوية حيثما أمكن وتأمين الوصول إليها.</p></article></div><div class="callout warning spaced"><span class="symbol">!</span><p><strong>قاعدة ذهبية:</strong> كمية البيانات وحدها لا تضمن الجودة. عينة أصغر لكنها دقيقة ومتنوعة وممثلة قد تكون أنفع من مجموعة كبيرة مليئة بالأخطاء أو التحيز.</p></div></section>
+
+<section class="content-section"><span class="kicker">06 / EVALUATION</span><h2>كيف نعرف أن النموذج جيد؟</h2><div class="grid two"><article class="card"><h3>Precision — الدقة الإيجابية</h3><p>من كل الرسائل التي صنفها النموذج Spam، كم رسالة كانت فعلًا مزعجة؟ ارتفاعها يقلل وضع الرسائل السليمة في مجلد البريد المزعج.</p></article><article class="card"><h3>Recall — الاسترجاع</h3><p>من كل الرسائل المزعجة فعلًا، كم واحدة اكتشفها النموذج؟ ارتفاعه يساعد على تقليل الرسائل المزعجة التي تتسرب إلى صندوق الوارد.</p></article><article class="card"><h3>False Positive</h3><p>رسالة سليمة صُنفت خطأً كبريد مزعج. قد يؤدي ذلك إلى فقدان رسالة مهمة.</p></article><article class="card"><h3>False Negative</h3><p>رسالة مزعجة صُنفت خطأً كسليمة. قد تصل رسالة احتيالية إلى المستخدم.</p></article></div><div class="callout"><span class="symbol">↗</span><p><strong>التقييم ليس رقمًا واحدًا:</strong> نختار المقاييس وفق تكلفة كل خطأ. ويمكن استخدام F1-score للجمع بين Precision وRecall، مع مراجعة مصفوفة الالتباس والسياق العملي.</p></div></section>
+
+<section class="content-section"><span class="kicker">07 / TRY THE IDEA</span><h2>جرّب درجة تصنيف تعليمية</h2><p>حرّك المؤشرات لرؤية كيف يمكن لمجموعة خصائص أن تؤثر في درجة نموذج تصنيف افتراضي. الأوزان والحد هنا تعليمية ثابتة وليست ناتجة عن تدريب حقيقي أو بيانات فعلية.</p><div class="interactive" data-ml-demo><div class="interactive-head"><h3>محاكاة درجة النموذج</h3><span class="pill primary">Toy model — غير مدرّب</span></div><div class="grid two"><div class="range-field"><div class="range-head"><label for="ml-phrase">مؤشر العبارة الترويجية</label><output data-value-for="ml-phrase">70%</output></div><input id="ml-phrase" type="range" min="0" max="100" value="70"></div><div class="range-field"><div class="range-head"><label for="ml-link">مؤشر الرابط غير المعتاد</label><output data-value-for="ml-link">60%</output></div><input id="ml-link" type="range" min="0" max="100" value="60"></div><div class="range-field"><div class="range-head"><label for="ml-sender">مؤشر سلوك المرسل</label><output data-value-for="ml-sender">35%</output></div><input id="ml-sender" type="range" min="0" max="100" value="35"></div></div><div class="result-box spaced"><div class="range-head"><strong>درجة Spam الافتراضية</strong><output data-ml-score>0%</output></div><div class="progress-meter spaced"><span data-ml-bar></span></div><p data-ml-label class="spaced" aria-live="polite"></p></div><p class="small-note">المعادلة التوضيحية: 38% للعبارة + 34% للرابط + 28% لسلوك المرسل. لا تعكس هذه الأوزان نموذجًا مدربًا أو احتمالًا معايرًا.</p></div></section>
+
+<section class="content-section"><span class="kicker">08 / TAKEAWAY</span><h2>دور المبرمج في التعلم الآلي</h2><p>يتحول جزء كبير من العمل من كتابة كل قاعدة قرار إلى جمع بيانات مناسبة وتسميتها وتجهيزها، واختيار خوارزمية، وتدريب النموذج وتقييمه على أمثلة جديدة. وتظل مسؤولية المبرمج قائمة في اختيار الهدف الصحيح، ومنع التسرب والتحيز، وفهم الأخطاء، ومراقبة النظام بعد النشر.</p><div class="hero-actions"><a class="btn" href="dl.html">التالي: التعلم العميق DL ←</a><a class="btn secondary" href="ai.html">مراجعة البرمجة التقليدية</a></div></section>
+
+
+<section class="content-section"><span class="kicker">SECTION SOURCES</span><h2>مصادر مرتبطة بهذا القسم</h2><div class="tag-row"><a class="pill" href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener noreferrer">Google ML Crash Course ↗</a><a class="pill" href="https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets" target="_blank" rel="noopener noreferrer">Train / Validation / Test ↗</a><a class="pill" href="https://archive.ics.uci.edu/dataset/94/spambase" target="_blank" rel="noopener noreferrer">UCI Spambase ↗</a></div></section>
+
+<label class="complete-toggle"><input type="checkbox" data-complete-page><span data-complete-label>علّم هذا القسم كمكتمل</span></label>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span>AI HIERARCHY<small>LEARN • COMPARE • VERIFY</small></span></a><p>مشروع تعليمي يشرح تطور دور المبرمج من كتابة القواعد الصريحة إلى بناء نماذج التعلم الآلي واستخدام الذكاء الاصطناعي التوليدي، مع مثال موحد هو تصنيف البريد المزعج.</p></div>
+      <div class="footer-links"><a href="ai.html">البرمجة التقليدية</a><a href="ml.html">التعلم الآلي</a><a href="dl.html">التعلم العميق</a><a href="comparison.html">المقارنة</a><a href="genai.html">GenAI والهلوسة</a><a href="references.html">المراجع</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 AI Hierarchy — مشروع تعليمي مدرسي</span><span>HTML · CSS · JavaScript · لا يتطلب حسابًا أو بيانات شخصية</span></div>
+  </div>
+</footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

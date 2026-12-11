@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1b">
+  <meta name="description" content="شرح الذكاء الاصطناعي التوليدي والنماذج اللغوية الكبيرة والهلوسة وطرق التحقق من المخرجات مع نشاط تفاعلي.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <title>الذكاء الاصطناعي التوليدي GenAI والهلوسة | AI Hierarchy</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page-id="genai">
+<a class="skip-link" href="#main-content">تجاوز إلى المحتوى</a>
+<div class="progress-track" aria-hidden="true"><span data-reading-progress></span></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="AI Hierarchy — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(-35 12 12)"/><path d="M12 2.5v2M12 19.5v2"/></svg></span>
+      <span>AI HIERARCHY<small>EXPLORE THE AI ECOSYSTEM</small></span>
+    </a>
+    <nav class="main-nav" data-nav aria-label="التنقل الرئيسي"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="فتح البحث" title="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="تغيير المظهر"></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav data-nav aria-label="التنقل على الهاتف"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+</header>
+<div class="search-panel" data-search-panel aria-hidden="true" role="dialog" aria-modal="true" aria-label="البحث في الموقع">
+  <div class="search-box">
+    <div class="interactive-head"><h3>ابحث داخل المشروع</h3><button class="icon-btn" type="button" data-search-close aria-label="إغلاق البحث">×</button></div>
+    <label class="field-label" for="site-search">اكتب اسم الموضوع أو المصطلح</label>
+    <input class="search-input" id="site-search" type="search" placeholder="مثل: التعلم الآلي، الهلوسة، الشبكات العصبية" data-search-input autocomplete="off">
+    <div class="search-results" data-search-results></div>
+    <p class="small-note">اختصار لوحة المفاتيح: Ctrl أو ⌘ + K</p>
+  </div>
+</div>
+<main id="main-content" class="container page-shell">
+
+<nav class="breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span>／</span><strong>GenAI</strong></nav>
+<header class="page-hero"><span class="eyebrow">GENERATIVE AI • HALLUCINATION & VERIFICATION</span><h1>الذكاء التوليدي: <span class="gradient-text">المبرمج يقود ويتحقق</span></h1><p class="lead">تستطيع أنظمة الذكاء الاصطناعي التوليدي إنشاء نصوص وصور وأكواد وغيرها. لكنها قد تنتج معلومات خاطئة بثقة؛ لذلك تصبح المراجعة والتحقق والمسؤولية جزءًا أساسيًا من عمل المبرمج.</p><div class="meta-row"><span class="pill primary">GenAI</span><span class="pill">LLMs • Transformers</span><span class="pill">Hallucination</span></div></header>
+
+<section class="content-section"><span class="kicker">01 / WHAT IS GENERATIVE AI?</span><h2>ما الذكاء الاصطناعي التوليدي؟</h2><p>Generative AI هي فئة من أنظمة الذكاء الاصطناعي مصممة لإنتاج محتوى جديد، مثل النصوص والصور والصوت والفيديو أو الشيفرات، استنادًا إلى الأنماط التي تعلمتها من بيانات التدريب والمدخلات التي يتلقاها النظام. هي ليست طبقة رابعة بسيطة بعد DL؛ بل وصف لقدرة أو نوع من الأنظمة التي تعتمد كثير من نماذجها الحديثة على التعلم العميق.</p><div class="callout"><span class="symbol">i</span><p><strong>العلاقة التقنية:</strong> تستخدم نماذج لغوية كبيرة كثيرة بنية Transformer، بينما تستخدم نماذج توليد الصور تقنيات مختلفة منها Diffusion Models. ليست كل أنظمة GenAI متطابقة في البنية أو طريقة التدريب.</p></div><div class="grid two spaced"><article class="card"><h3>نموذج تصنيف تنبؤي</h3><p>يستقبل رسالة ويقدّر الفئة المناسبة: Spam أو Not Spam. المخرج الأساسي هو تصنيف أو درجة لكل فئة.</p></article><article class="card"><h3>نموذج توليدي</h3><p>يستقبل تعليمات وسياقًا، ثم ينشئ محتوى جديدًا مثل تلخيص رسالة أو صياغة رد أو اقتراح نص. يجب التحقق من الحقائق قبل الاعتماد عليه.</p></article></div></section>
+
+<section class="content-section"><span class="kicker">02 / HOW DOES AN LLM WORK?</span><h2>كيف تنتج النماذج اللغوية الكبيرة إجابة؟</h2><div class="steps"><article class="step"><h4>التدريب المسبق</h4><p>يتعلم النموذج أنماطًا إحصائية من كميات كبيرة من النصوص.</p></article><article class="step"><h4>تمثيل النص</h4><p>يحوّل النص إلى وحدات تسمى Tokens وتمثيلات رقمية.</p></article><article class="step"><h4>السياق والانتباه</h4><p>تساعد آليات مثل Attention على ربط أجزاء السياق.</p></article><article class="step"><h4>توليد Tokens</h4><p>يتنبأ النموذج بالوحدة التالية تباعًا لتكوين المخرجات.</p></article></div><p class="muted spaced">هذا شرح مبسط للنماذج اللغوية ذاتية الانحدار. طريقة عمل النماذج التوليدية الأخرى، مثل بعض نماذج الصور والصوت، قد تختلف.</p></section>
+
+<section class="content-section"><span class="kicker">03 / PROGRAMMER'S ROLE</span><h2>ما الذي يفعله المبرمج في عصر GenAI؟</h2><div class="grid three"><article class="card"><h3>Problem Framing</h3><p>تحديد المهمة والقيود ومعيار النجاح، وتقرير هل GenAI مناسب أصلًا.</p></article><article class="card"><h3>Prompt Design</h3><p>كتابة تعليمات واضحة وتوفير سياق وأمثلة وحدود للمخرجات.</p></article><article class="card"><h3>Tool & API Integration</h3><p>ربط النموذج بالتطبيقات والبيانات والواجهات بطريقة آمنة.</p></article><article class="card"><h3>Evaluation</h3><p>تصميم اختبارات للحالات الطبيعية والصعبة وقياس جودة النتائج.</p></article><article class="card"><h3>Security & Privacy</h3><p>حماية البيانات الحساسة ومقاومة إساءة الاستخدام وحقن التعليمات.</p></article><article class="card"><h3>Human Oversight</h3><p>مراجعة النتائج المهمة، وتصحيح الأخطاء، وتحديد متى يلزم تدخل خبير.</p></article></div></section>
+
+<section class="content-section"><span class="kicker">04 / HALLUCINATION</span><h2>ما المقصود بهلوسة الذكاء الاصطناعي؟</h2><p>يُستخدم مصطلح Hallucination، ويستخدم NIST أيضًا مصطلح Confabulation، لوصف مخرجات يولدها النظام ويعرضها بثقة لكنها خاطئة أو مختلقة أو غير مدعومة. قد تشمل مراجع غير موجودة، أو تفاصيل تقنية غير صحيحة، أو حسابات خاطئة، أو ادعاءات لا يسندها دليل.</p><div class="grid two"><article class="card"><div class="card-icon rose">!</div><h3>مثال: مرجع مختلق</h3><p>قد يذكر النموذج عنوان دراسة أو اسم مؤلف أو رابطًا يبدو أكاديميًا لكنه غير موجود.</p></article><article class="card"><div class="card-icon gold">?</div><h3>مثال: إجابة واثقة وخاطئة</h3><p>قد يقدم تفسيرًا أو رقمًا أو كودًا يبدو مقنعًا لكنه يحتوي خطأ منطقيًا أو واقعيًا.</p></article></div><div class="callout warning spaced"><span class="symbol">!</span><p><strong>لماذا تحدث؟</strong> نماذج اللغة تولّد النص اعتمادًا على أنماط تعلمتها وآلية التنبؤ بالرموز التالية؛ وهذا لا يضمن التحقق من الحقيقة الواقعية لكل جملة تنتجها.</p></div></section>
+
+<section class="content-section"><span class="kicker">05 / VERIFICATION CHECKLIST</span><h2>كيف يتحقق المبرمج من صحة المخرجات؟</h2><ol class="number-list"><li><strong>تفكيك الإجابة:</strong> استخراج الادعاءات الواقعية والأرقام والأسماء والنتائج التي تحتاج دليلًا.</li><li><strong>الرجوع للمصدر الأصلي:</strong> البحث في الوثائق الرسمية والأبحاث الأصلية، وليس الاكتفاء بإعادة صياغة النموذج.</li><li><strong>فحص الروابط والمراجع:</strong> فتح الرابط والتحقق من وجود المرجع ومطابقة عنوانه ومؤلفيه ومحتواه.</li><li><strong>إعادة الحساب أو تشغيل الكود:</strong> التحقق مستقلًا من العمليات والبرامج في بيئة اختبار آمنة.</li><li><strong>المقارنة المستقلة:</strong> مقارنة الادعاءات المهمة بمصدر مستقل آخر موثوق.</li><li><strong>مراجعة بشرية:</strong> الاستعانة بخبير عندما تكون النتائج عالية الأثر أو متخصصة.</li><li><strong>توثيق القرار:</strong> تسجيل ما تم التحقق منه وما بقي غير مؤكد وتصحيح المخرجات قبل النشر.</li></ol><div class="callout"><span class="symbol">✓</span><p><strong>تذكّر:</strong> لا توجد أداة آلية بسيطة تضمن اكتشاف كل هلوسة. أفضل حماية عملية هي مزيج من المصادر الموثوقة والاختبار المستقل والمراجعة البشرية المناسبة.</p></div></section>
+
+<section class="content-section"><span class="kicker">06 / TEST YOURSELF</span><h2>نشاط: هل تقبل هذه الإجابة؟</h2><p>اقرأ كل موقف واختر التصرف الأكثر مسؤولية. الهدف هو التدريب على التحقق، وليس الحكم على نظام بعينه.</p><div class="grid two"><article class="interactive" data-hallucination-question data-correct="verify" data-explanation="يجب فتح المرجع والتحقق من وجوده ومطابقة محتواه قبل الاستشهاد به."><h3>الموقف الأول</h3><p class="muted">اقترح نموذج GenAI مرجعًا علميًا بعنوان مناسب جدًا، لكنه لم يرفق DOI أو رابطًا رسميًا.</p><div class="quiz-options"><button class="quiz-option" type="button" data-answer="accept">أستخدمه فورًا لأن العنوان مقنع.</button><button class="quiz-option" type="button" data-answer="verify">أبحث عن المرجع في موقع الناشر أو قاعدة أكاديمية.</button><button class="quiz-option" type="button" data-answer="ignore">أغيّر اسم المؤلف وأستشهد به.</button></div><div class="feedback" data-hallucination-feedback aria-live="polite"></div></article><article class="interactive" data-hallucination-question data-correct="verify-run" data-explanation="يجب اختبار الكود ومراجعته وفهم مصدره في بيئة آمنة قبل دمجه."><h3>الموقف الثاني</h3><p class="muted">أنتج النموذج كودًا لحذف ملفات مكررة من جهازك. ما التصرف الصحيح؟</p><div class="quiz-options"><button class="quiz-option" type="button" data-answer="run">أشغله مباشرة على الملفات الأصلية.</button><button class="quiz-option" type="button" data-answer="verify-run">أراجعه وأختبره على ملفات تجريبية أو نسخة احتياطية أولًا.</button><button class="quiz-option" type="button" data-answer="trust">أفترض أنه آمن لأنه يعمل دون رسالة خطأ.</button></div><div class="feedback" data-hallucination-feedback aria-live="polite"></div></article></div><p class="small-note">الإجابة الصحيحة هي مراجعة الكود واختباره على ملفات تجريبية أو نسخة احتياطية قبل تشغيله على الملفات الأصلية.</p></section>
+
+<section class="content-section"><span class="kicker">07 / FINAL RESEARCH CONCLUSION</span><h2>الخلاصة: إلى أي مدى يتغير دور المبرمج؟</h2><div class="card"><p class="lead">يتغير دور المبرمج بوضوح في طبيعة عمله، لكنه لا يختفي. ففي البرمجة التقليدية يحدد القواعد ويكتب منطق القرار صراحةً. وفي التعلم الآلي يهيئ البيانات ويختار الخوارزمية ويدرب النموذج ويختبره ويتابع أداءه. ومع الذكاء الاصطناعي التوليدي يصبح أكثر انخراطًا في صياغة المهام والتعليمات ودمج النماذج داخل الأنظمة وتقييم المخرجات والتحقق منها وحماية البيانات ومراجعة المخاطر. لذلك يمكن القول إن دوره ينتقل من كتابة كل قاعدة يدويًا إلى هندسة أنظمة ذكية والإشراف عليها، مع بقاء مسؤوليته عن الجودة والدقة والأمان والنتيجة النهائية.</p></div><div class="hero-actions"><a class="btn" href="../index.html">العودة إلى الصفحة الرئيسية</a><a class="btn secondary" href="references.html">راجع المصادر العلمية</a></div></section>
+
+
+<section class="content-section"><span class="kicker">SECTION SOURCES</span><h2>مصادر مرتبطة بهذا القسم</h2><div class="tag-row"><a class="pill" href="https://doi.org/10.6028/NIST.AI.600-1" target="_blank" rel="noopener noreferrer">NIST — Generative AI Profile ↗</a><a class="pill" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer">Transformer Research Paper ↗</a><a class="pill" href="references.html">كل المراجع العلمية ↗</a></div></section>
+
+<label class="complete-toggle"><input type="checkbox" data-complete-page><span data-complete-label>علّم هذا القسم كمكتمل</span></label>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span>AI HIERARCHY<small>LEARN • COMPARE • VERIFY</small></span></a><p>مشروع تعليمي يشرح تطور دور المبرمج من كتابة القواعد الصريحة إلى بناء نماذج التعلم الآلي واستخدام الذكاء الاصطناعي التوليدي، مع مثال موحد هو تصنيف البريد المزعج.</p></div>
+      <div class="footer-links"><a href="ai.html">البرمجة التقليدية</a><a href="ml.html">التعلم الآلي</a><a href="dl.html">التعلم العميق</a><a href="comparison.html">المقارنة</a><a href="genai.html">GenAI والهلوسة</a><a href="references.html">المراجع</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 AI Hierarchy — مشروع تعليمي مدرسي</span><span>HTML · CSS · JavaScript · لا يتطلب حسابًا أو بيانات شخصية</span></div>
+  </div>
+</footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

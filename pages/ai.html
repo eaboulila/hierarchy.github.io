@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1b">
+  <meta name="description" content="شرح الذكاء الاصطناعي والبرمجة القائمة على القواعد مع محاكاة تصنيف البريد المزعج ومهام المبرمج.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <title>الذكاء الاصطناعي والبرمجة التقليدية | AI Hierarchy</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page-id="ai">
+<a class="skip-link" href="#main-content">تجاوز إلى المحتوى</a>
+<div class="progress-track" aria-hidden="true"><span data-reading-progress></span></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="AI Hierarchy — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(-35 12 12)"/><path d="M12 2.5v2M12 19.5v2"/></svg></span>
+      <span>AI HIERARCHY<small>EXPLORE THE AI ECOSYSTEM</small></span>
+    </a>
+    <nav class="main-nav" data-nav aria-label="التنقل الرئيسي"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="فتح البحث" title="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="تغيير المظهر"></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav data-nav aria-label="التنقل على الهاتف"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+</header>
+<div class="search-panel" data-search-panel aria-hidden="true" role="dialog" aria-modal="true" aria-label="البحث في الموقع">
+  <div class="search-box">
+    <div class="interactive-head"><h3>ابحث داخل المشروع</h3><button class="icon-btn" type="button" data-search-close aria-label="إغلاق البحث">×</button></div>
+    <label class="field-label" for="site-search">اكتب اسم الموضوع أو المصطلح</label>
+    <input class="search-input" id="site-search" type="search" placeholder="مثل: التعلم الآلي، الهلوسة، الشبكات العصبية" data-search-input autocomplete="off">
+    <div class="search-results" data-search-results></div>
+    <p class="small-note">اختصار لوحة المفاتيح: Ctrl أو ⌘ + K</p>
+  </div>
+</div>
+<main id="main-content" class="container page-shell">
+
+<nav class="breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span>／</span><strong>AI</strong></nav>
+<header class="page-hero"><span class="eyebrow">ARTIFICIAL INTELLIGENCE • RULE-BASED SYSTEMS</span><h1>الذكاء الاصطناعي: <span class="gradient-text">منطق يكتبه المبرمج</span></h1><p class="lead">قبل أن يتعلم الحاسوب الأنماط من البيانات، كان يمكن حل كثير من المشكلات بكتابة تعليمات وقواعد واضحة تحدد ما يجب فعله في كل حالة.</p><div class="meta-row"><span class="pill primary">AI</span><span class="pill">Rule-Based Systems</span><span class="pill">Traditional Programming</span></div></header>
+
+<section class="content-section"><span class="kicker">01 / THE CONCEPT</span><h2>ما الذكاء الاصطناعي؟</h2><p>الذكاء الاصطناعي (Artificial Intelligence — AI) مجال يهتم ببناء أنظمة تستطيع، وفق أهداف محددة، استنتاج معلومات أو إنتاج تنبؤات أو توصيات أو قرارات تؤثر في بيئات رقمية أو مادية. وتختلف طرق بناء هذه الأنظمة؛ فمنها أنظمة تعتمد على قواعد صريحة، ومنها أنظمة تتعلم أنماطًا من البيانات.</p><div class="callout"><span class="symbol">i</span><p><strong>تمييز مهم:</strong> البرمجة التقليدية القائمة على القواعد تُعد أحد الأساليب الممكنة لبناء نظام ذكي، لكنها ليست مرادفًا لكل الذكاء الاصطناعي. كما أن وجود قواعد شرطية وحده لا يعني أن النظام يستخدم التعلم الآلي.</p></div></section>
+
+<section class="content-section"><span class="kicker">02 / TRADITIONAL PROGRAMMING</span><h2>كيف يعمل النهج القائم على القواعد؟</h2><p>في البرمجة التقليدية يحدد المبرمج المنطق الذي يربط المدخلات بالنتيجة. يختار الخصائص التي يفحصها النظام، ثم يكتب شروطًا صريحة مثل <span class="ltr">IF / ELSE</span>. لا يستنتج البرنامج القواعد من أمثلة التدريب؛ بل ينفذ القواعد التي صاغها الإنسان.</p><div class="flow" aria-label="مخطط البرمجة التقليدية"><div class="flow-node">مدخلات الرسالة<small>المرسل، النص، الرابط</small></div><span class="flow-arrow">←</span><div class="flow-node">استخراج الخصائص<small>ما الذي سنفحصه؟</small></div><span class="flow-arrow">←</span><div class="flow-node">قواعد صريحة<small>IF / ELSE</small></div><span class="flow-arrow">←</span><div class="flow-node">قرار التصنيف<small>Spam أو Not Spam</small></div></div></section>
+
+<section class="content-section"><span class="kicker">03 / PROGRAMMER'S TASKS</span><h2>ما مهام المبرمج؟</h2><div class="grid two"><article class="card"><div class="card-icon">01</div><h3>فهم المشكلة</h3><p>تحديد معنى البريد المزعج، ومن سيستخدم النظام، وما الأخطاء التي يجب تقليلها.</p></article><article class="card"><div class="card-icon blue">02</div><h3>اختيار الإشارات</h3><p>تحديد خصائص قد تشير إلى الرسائل المزعجة، مثل نمط المرسل أو الرابط أو بعض العبارات.</p></article><article class="card"><div class="card-icon mint">03</div><h3>كتابة القواعد</h3><p>تحويل الخبرة والمعايير إلى شروط قابلة للتنفيذ، مع تحديد أولوية القواعد عند تعارضها.</p></article><article class="card"><div class="card-icon gold">04</div><h3>الاختبار والصيانة</h3><p>تجربة حالات مختلفة، اكتشاف الاستثناءات، وتحديث القواعد عندما تتغير أساليب الرسائل المزعجة.</p></article></div></section>
+
+<section class="content-section"><span class="kicker">04 / INTERACTIVE DEMO</span><h2>جرّب مصنفًا قائمًا على القواعد</h2><p>اختر خصائص الرسالة. سيطبق المثال شروطًا صريحة محددة مسبقًا، ويعرض سبب القرار. هذه محاكاة تعليمية مبسطة وليست نظام بريد حقيقيًا.</p><div class="interactive"><div class="interactive-head"><h3>قاعدة التصنيف Rule Engine</h3><span class="pill primary">محاكاة توضيحية</span></div><form data-rule-form><div class="form-grid"><div class="field"><label for="sender">عنوان المرسل (اختياري)</label><input id="sender" name="sender" type="text" maxlength="100" placeholder="مثال: offers@example.com"></div><div class="field"><span class="field-label">خصائص الرسالة</span><label class="check-row"><input type="checkbox" name="blocked"> المرسل موجود في قائمة الحظر</label><label class="check-row"><input type="checkbox" name="phrase"> تحتوي عبارة ترويجية مشبوهة</label><label class="check-row"><input type="checkbox" name="link"> تحتوي رابطًا بنمط مشبوه</label></div></div><div class="hero-actions"><button class="btn" type="submit">طبّق القواعد</button></div></form><div class="result-box" data-rule-result aria-live="polite"><strong>بانتظار الاختبار</strong><p>حدد خاصية واحدة على الأقل أو اتركها كلها غير محددة، ثم اضغط «طبّق القواعد».</p></div></div></section>
+
+<section class="content-section"><span class="kicker">05 / LIMITATIONS</span><h2>ما حدود هذا النهج؟</h2><div class="grid two"><div class="card"><h3>مزايا</h3><ul class="muted"><li>منطقه واضح ويمكن فحصه قاعدة بقاعدة.</li><li>قد يكون فعالًا عندما تكون الشروط معروفة ومستقرة.</li><li>لا يحتاج إلى تدريب نموذج إحصائي.</li></ul></div><div class="card"><h3>تحديات</h3><ul class="muted"><li>قد تتزايد القواعد ويصعب صيانتها.</li><li>قد لا تغطي القواعد أساليب احتيال جديدة.</li><li>اختيار عتبة أو عبارة خاطئة قد يحجب رسالة سليمة.</li></ul></div></div><div class="callout warning spaced"><span class="symbol">!</span><p><strong>مثال على الخطأ:</strong> رسالة سليمة قد تحتوي كلمة تسويقية أو رابطًا مشروعًا؛ لذلك لا ينبغي اعتبار أي إشارة منفردة دليلًا قاطعًا على أن الرسالة مزعجة.</p></div></section>
+
+<section class="content-section"><span class="kicker">06 / TAKEAWAY</span><h2>ماذا تعلمنا؟</h2><p>في هذا النهج يكون المبرمج مسؤولًا عن تحويل فهم المشكلة إلى قواعد يدوية، ثم اختبار هذه القواعد وتحديثها. المدخل الأساسي هنا هو <strong>المنطق والقواعد الصريحة</strong> التي يكتبها المبرمج، بينما ينتقل التعلم الآلي إلى استخدام أمثلة وبيانات لاكتشاف الأنماط.</p><div class="hero-actions"><a class="btn" href="ml.html">التالي: التعلم الآلي ML ←</a><a class="btn secondary" href="../index.html">العودة للرئيسية</a></div></section>
+
+
+<section class="content-section"><span class="kicker">SECTION SOURCES</span><h2>مصادر مرتبطة بهذا القسم</h2><div class="tag-row"><a class="pill" href="https://oecd.ai/en/dashboards/policy-initiatives/updated-oecd-definition-of-an-ai-system-4108" target="_blank" rel="noopener noreferrer">OECD — AI System Definition ↗</a><a class="pill" href="references.html">كل المراجع العلمية ↗</a></div></section>
+
+<label class="complete-toggle"><input type="checkbox" data-complete-page><span data-complete-label>علّم هذا القسم كمكتمل</span></label>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span>AI HIERARCHY<small>LEARN • COMPARE • VERIFY</small></span></a><p>مشروع تعليمي يشرح تطور دور المبرمج من كتابة القواعد الصريحة إلى بناء نماذج التعلم الآلي واستخدام الذكاء الاصطناعي التوليدي، مع مثال موحد هو تصنيف البريد المزعج.</p></div>
+      <div class="footer-links"><a href="ai.html">البرمجة التقليدية</a><a href="ml.html">التعلم الآلي</a><a href="dl.html">التعلم العميق</a><a href="comparison.html">المقارنة</a><a href="genai.html">GenAI والهلوسة</a><a href="references.html">المراجع</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 AI Hierarchy — مشروع تعليمي مدرسي</span><span>HTML · CSS · JavaScript · لا يتطلب حسابًا أو بيانات شخصية</span></div>
+  </div>
+</footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1b">
+  <meta name="description" content="شرح التعلم العميق والشبكات العصبية الاصطناعية وطبقاتها وForward Propagation وBackpropagation وحدود تشبيهها بالدماغ.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <title>التعلم العميق DL | AI Hierarchy</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page-id="dl">
+<a class="skip-link" href="#main-content">تجاوز إلى المحتوى</a>
+<div class="progress-track" aria-hidden="true"><span data-reading-progress></span></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="AI Hierarchy — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(-35 12 12)"/><path d="M12 2.5v2M12 19.5v2"/></svg></span>
+      <span>AI HIERARCHY<small>EXPLORE THE AI ECOSYSTEM</small></span>
+    </a>
+    <nav class="main-nav" data-nav aria-label="التنقل الرئيسي"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="فتح البحث" title="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="تغيير المظهر"></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav data-nav aria-label="التنقل على الهاتف"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+</header>
+<div class="search-panel" data-search-panel aria-hidden="true" role="dialog" aria-modal="true" aria-label="البحث في الموقع">
+  <div class="search-box">
+    <div class="interactive-head"><h3>ابحث داخل المشروع</h3><button class="icon-btn" type="button" data-search-close aria-label="إغلاق البحث">×</button></div>
+    <label class="field-label" for="site-search">اكتب اسم الموضوع أو المصطلح</label>
+    <input class="search-input" id="site-search" type="search" placeholder="مثل: التعلم الآلي، الهلوسة، الشبكات العصبية" data-search-input autocomplete="off">
+    <div class="search-results" data-search-results></div>
+    <p class="small-note">اختصار لوحة المفاتيح: Ctrl أو ⌘ + K</p>
+  </div>
+</div>
+<main id="main-content" class="container page-shell">
+
+<nav class="breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span>／</span><strong>DL</strong></nav>
+<header class="page-hero"><span class="eyebrow">DEEP LEARNING • NEURAL NETWORKS</span><h1>التعلم العميق: <span class="gradient-text">شبكات تتعلم التمثيلات</span></h1><p class="lead">يستخدم التعلم العميق شبكات عصبية اصطناعية مكوّنة من طبقات متعددة. تتعلم الشبكة معاملات تساعدها على تحويل المدخلات إلى تمثيلات ثم إلى مخرجات مفيدة.</p><div class="meta-row"><span class="pill primary">DL ⊂ ML</span><span class="pill">Neural Networks</span><span class="pill">Weights & Biases</span></div></header>
+
+<section class="content-section"><span class="kicker">01 / WHAT IS DL?</span><h2>ما التعلم العميق؟</h2><p>التعلم العميق (Deep Learning — DL) فرع من التعلم الآلي يعتمد على شبكات عصبية اصطناعية ذات طبقات متعددة. تساعد هذه الطبقات النموذج على تعلم تمثيلات متدرجة من البيانات، وقد تكون فعالة في الصور والصوت والنصوص وغيرها من المهام، لكنها تحتاج غالبًا إلى بيانات وموارد حوسبة مناسبة وضبط وتقييم دقيق.</p><div class="callout"><span class="symbol">i</span><p><strong>العلاقة:</strong> كل تعلم عميق يُعد تعلمًا آليًا، لكن ليس كل تعلم آلي تعلمًا عميقًا. يمكن حل بعض مهام تصنيف البريد بنماذج أبسط مثل Naive Bayes أو Logistic Regression دون شبكة عميقة.</p></div></section>
+
+<section class="content-section"><span class="kicker">02 / ARTIFICIAL NEURAL NETWORK</span><h2>ما مكونات الشبكة العصبية؟</h2><div class="grid three"><article class="card"><div class="card-icon">IN</div><h3>Input Layer</h3><p>تستقبل الخصائص الرقمية المستخرجة من البريد، مثل تمثيل الكلمات أو معلومات المرسل.</p></article><article class="card"><div class="card-icon blue">H</div><h3>Hidden Layers</h3><p>تجمع الإشارات وتحوّلها عبر أوزان وانحيازات ودوال تنشيط لتكوين تمثيلات داخلية.</p></article><article class="card"><div class="card-icon mint">OUT</div><h3>Output Layer</h3><p>تنتج قيمة أو درجات يمكن تفسيرها كتصنيف Spam أو Not Spam بعد تطبيق طريقة القرار المناسبة.</p></article></div></section>
+
+<section class="content-section"><span class="kicker">03 / EXPLORE THE NETWORK</span><h2>استكشف طبقات شبكة مبسطة</h2><p>اضغط على أي عقدة لمعرفة دورها. الرسم تصوري؛ لا يمثل بنية نموذج مدرب ولا يعرض أوزانًا فعلية.</p><div class="diagram-panel"><div class="network" aria-label="رسم شبكة عصبية بثلاث طبقات"><svg class="network-lines" viewBox="0 0 700 210" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="network-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#57b8ff"/></marker></defs><g marker-end="url(#network-arrow)"><line x1="80" y1="35" x2="350" y2="28"/><line x1="80" y1="35" x2="350" y2="105"/><line x1="80" y1="35" x2="350" y2="182"/><line x1="80" y1="105" x2="350" y2="28"/><line x1="80" y1="105" x2="350" y2="105"/><line x1="80" y1="105" x2="350" y2="182"/><line x1="80" y1="175" x2="350" y2="28"/><line x1="80" y1="175" x2="350" y2="105"/><line x1="80" y1="175" x2="350" y2="182"/><line x1="350" y1="28" x2="620" y2="70"/><line x1="350" y1="105" x2="620" y2="70"/><line x1="350" y1="182" x2="620" y2="70"/></g></svg><div class="network-column"><span class="network-label">INPUT</span><button class="neuron" data-neuron data-layer="طبقة الإدخال" data-description="طبقة الإدخال تستقبل خصائص البريد بعد تحويلها إلى أرقام، مثل تكرار كلمات أو تمثيلات متجهية.">x₁</button><button class="neuron" data-neuron data-layer="طبقة الإدخال" data-description="قد تمثل هذه العقدة خاصية أخرى للرسالة، مثل وجود رابط أو سمات نصية.">x₂</button><button class="neuron" data-neuron data-layer="طبقة الإدخال" data-description="تمثل هذه العقدة مدخلًا إضافيًا. في الشبكات الحقيقية قد تكون الخصائص كثيرة جدًا.">x₃</button></div><div class="network-column"><span class="network-label">HIDDEN</span><button class="neuron" data-neuron data-layer="طبقة مخفية" data-description="تجمع هذه الوحدة المدخلات باستخدام أوزان، ثم يضاف الانحياز وتطبق دالة تنشيط لإنتاج قيمة جديدة.">h₁</button><button class="neuron" data-neuron data-layer="طبقة مخفية" data-description="الطبقات المخفية تحول البيانات إلى تمثيلات تساعد النموذج على التقاط علاقات قد لا تكون واضحة في المدخلات الأصلية.">h₂</button><button class="neuron" data-neuron data-layer="طبقة مخفية" data-description="تتغير الأوزان خلال التدريب لتقليل دالة الخسارة على بيانات التدريب.">h₃</button></div><div class="network-column"><span class="network-label">OUTPUT</span><button class="neuron" data-neuron data-layer="طبقة الإخراج" data-description="قد تنتج الشبكة درجة أو احتمالية تقديرية لفئة Spam، ثم يستخدم حد قرار لتحديد الفئة.">ŷ</button><span class="small-note">Spam / Not Spam</span></div></div><p class="network-direction" dir="ltr">INPUT <span>→</span> HIDDEN <span>→</span> OUTPUT</p><div class="neuron-info" data-neuron-info aria-live="polite">اختر عقدة من الرسم لعرض شرحها.</div><div class="hero-actions"><button class="btn small" type="button" data-network-run>شاهد مرور الإشارة</button></div><p class="small-note">اتجاه انتقال الإشارة في الرسم: من طبقة الإدخال إلى الطبقة المخفية ثم طبقة الإخراج. الحركة توضيحية فقط ولا تمثل تدريب شبكة فعلية.</p></div></section>
+
+<section class="content-section"><span class="kicker">04 / HOW LEARNING HAPPENS</span><h2>كيف تتعلم الشبكة؟</h2><div class="steps"><article class="step"><h4>Forward Propagation</h4><p>تمر المدخلات عبر الطبقات لإنتاج توقع.</p></article><article class="step"><h4>Loss Function</h4><p>تقيس الفرق بين التوقع والوسم الصحيح.</p></article><article class="step"><h4>Backpropagation</h4><p>تحسب كيف تؤثر المعاملات في الخطأ.</p></article><article class="step"><h4>Optimization</h4><p>تحدّث الأوزان لتقليل الخسارة تدريجيًا.</p></article></div><p class="muted spaced">تتكرر العملية على أمثلة التدريب. بعد ذلك يجب اختبار النموذج على بيانات مستقلة لم يسبق له رؤيتها، ومقارنة أدائه بخط أساس مناسب.</p></section>
+
+<section class="content-section"><span class="kicker">05 / PROGRAMMER'S ROLE</span><h2>ما دور المبرمج في تصميم الشبكة وتدريبها؟</h2><ol class="number-list"><li>اختيار المشكلة والبيانات وتمثيل المدخلات.</li><li>تحديد بنية الشبكة: عدد الطبقات والوحدات وطريقة الاتصال.</li><li>اختيار دوال التنشيط ودالة الخسارة والمُحسّن.</li><li>تحديد إعدادات التدريب مثل معدل التعلم وحجم الدفعة وعدد العصور.</li><li>مراقبة منحنيات التدريب والتحقق واكتشاف Overfitting أو Underfitting.</li><li>تقييم النموذج على بيانات اختبار مستقلة وفحص أنواع الأخطاء.</li><li>تحسين النموذج ومراقبته بعد النشر ومراعاة التكلفة والخصوصية.</li></ol></section>
+
+<section class="content-section"><span class="kicker">06 / BRAIN ANALOGY</span><h2>هل الشبكة العصبية مثل الدماغ البشري؟</h2><div class="grid two"><article class="card"><h3>أوجه تشابه محدودة</h3><p>الاسم والفكرة العامة مستوحيان جزئيًا من الخلايا العصبية والاتصالات في الأنظمة البيولوجية، كما أن هناك وحدات مترابطة تعالج الإشارات.</p></article><article class="card"><h3>اختلافات جوهرية</h3><p>الوحدات الاصطناعية عمليات رياضية مبسطة. طريقة التعلم والبنية والطاقة والخبرة الحسية والمرونة البيولوجية تختلف اختلافًا كبيرًا عن الدماغ.</p></article></div><div class="callout warning spaced"><span class="symbol">!</span><p><strong>لا تبالغ في التشبيه:</strong> نجاح شبكة عصبية في تصنيف البريد لا يعني أنها تفكر أو تفهم كما يفعل الإنسان، ولا يثبت أنها واعية.</p></div></section>
+
+<section class="content-section"><span class="kicker">07 / WHEN TO USE DL?</span><h2>هل نحتاج دائمًا إلى التعلم العميق؟</h2><p>لا. ينبغي اختيار التقنية وفق المشكلة وحجم البيانات وجودتها والموارد المطلوبة وقابلية التفسير وتكلفة الأخطاء. في بعض مجموعات البيانات الجدولية أو المهام الصغيرة قد يكون نموذج ML أبسط أسهل في التدريب والتفسير والصيانة، وقد يحقق أداءً مناسبًا.</p><div class="hero-actions"><a class="btn" href="comparison.html">التالي: المقارنة بين النهجين ←</a><a class="btn secondary" href="ml.html">مراجعة ML</a></div></section>
+
+
+<section class="content-section"><span class="kicker">SECTION SOURCES</span><h2>مصادر مرتبطة بهذا القسم</h2><div class="tag-row"><a class="pill" href="https://www.deeplearningbook.org/" target="_blank" rel="noopener noreferrer">Deep Learning Book ↗</a><a class="pill" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer">Attention Is All You Need ↗</a></div></section>
+
+<label class="complete-toggle"><input type="checkbox" data-complete-page><span data-complete-label>علّم هذا القسم كمكتمل</span></label>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span>AI HIERARCHY<small>LEARN • COMPARE • VERIFY</small></span></a><p>مشروع تعليمي يشرح تطور دور المبرمج من كتابة القواعد الصريحة إلى بناء نماذج التعلم الآلي واستخدام الذكاء الاصطناعي التوليدي، مع مثال موحد هو تصنيف البريد المزعج.</p></div>
+      <div class="footer-links"><a href="ai.html">البرمجة التقليدية</a><a href="ml.html">التعلم الآلي</a><a href="dl.html">التعلم العميق</a><a href="comparison.html">المقارنة</a><a href="genai.html">GenAI والهلوسة</a><a href="references.html">المراجع</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 AI Hierarchy — مشروع تعليمي مدرسي</span><span>HTML · CSS · JavaScript · لا يتطلب حسابًا أو بيانات شخصية</span></div>
+  </div>
+</footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

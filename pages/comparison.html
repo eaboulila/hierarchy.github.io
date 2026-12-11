@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1b">
+  <meta name="description" content="مقارنة دور المبرمج من حيث المهام والبيانات والجهد والدقة وقابلية التفسير والصيانة، مع استطلاع استخدام GenAI اختياري محلي.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <title>مقارنة البرمجة التقليدية والتعلم الآلي | AI Hierarchy</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page-id="comparison">
+<a class="skip-link" href="#main-content">تجاوز إلى المحتوى</a>
+<div class="progress-track" aria-hidden="true"><span data-reading-progress></span></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="AI Hierarchy — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4.4" transform="rotate(-35 12 12)"/><path d="M12 2.5v2M12 19.5v2"/></svg></span>
+      <span>AI HIERARCHY<small>EXPLORE THE AI ECOSYSTEM</small></span>
+    </a>
+    <nav class="main-nav" data-nav aria-label="التنقل الرئيسي"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="فتح البحث" title="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="تغيير المظهر"></button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" data-mobile-nav data-nav aria-label="التنقل على الهاتف"><a href="../index.html" data-section="home">الرئيسية</a><a href="ai.html" data-section="ai">AI</a><a href="ml.html" data-section="ml">ML</a><a href="dl.html" data-section="dl">DL</a><a href="comparison.html" data-section="comparison">المقارنة</a><a href="genai.html" data-section="genai">GenAI</a><a href="references.html" data-section="references">المراجع</a></nav>
+</header>
+<div class="search-panel" data-search-panel aria-hidden="true" role="dialog" aria-modal="true" aria-label="البحث في الموقع">
+  <div class="search-box">
+    <div class="interactive-head"><h3>ابحث داخل المشروع</h3><button class="icon-btn" type="button" data-search-close aria-label="إغلاق البحث">×</button></div>
+    <label class="field-label" for="site-search">اكتب اسم الموضوع أو المصطلح</label>
+    <input class="search-input" id="site-search" type="search" placeholder="مثل: التعلم الآلي، الهلوسة، الشبكات العصبية" data-search-input autocomplete="off">
+    <div class="search-results" data-search-results></div>
+    <p class="small-note">اختصار لوحة المفاتيح: Ctrl أو ⌘ + K</p>
+  </div>
+</div>
+<main id="main-content" class="container page-shell">
+
+<nav class="breadcrumb" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span>／</span><strong>المقارنة</strong></nav>
+<header class="page-hero"><span class="eyebrow">COMPARATIVE ANALYSIS • PROGRAMMER ROLE</span><h1>من يكتب القرار؟ <span class="gradient-text">قواعد أم بيانات؟</span></h1><p class="lead">نقارن الآن دور المبرمج في النهج التقليدي ونهج التعلم الآلي عند معالجة المشكلة نفسها: تصنيف البريد الإلكتروني إلى مزعج أو سليم.</p><div class="meta-row"><span class="pill primary">Rule-Based vs ML</span><span class="pill">Effort • Data • Accuracy • Explainability</span></div></header>
+
+<section class="content-section"><span class="kicker">01 / SIDE-BY-SIDE</span><h2>جدول المقارنة</h2><p>المقارنة وصفية وليست حكمًا مطلقًا؛ فالنتائج تعتمد على طبيعة المشكلة والبيانات والتنفيذ وتكلفة الأخطاء.</p><div class="table-wrap"><table class="comparison-table"><thead><tr><th scope="col">وجه المقارنة</th><th scope="col">البرمجة التقليدية — Rules</th><th scope="col">التعلم الآلي — ML</th></tr></thead><tbody>
+<tr><th scope="row">المهمة الرئيسية</th><td>صياغة شروط واضحة تحدد القرار في الحالات المختلفة.</td><td>إعداد البيانات واختيار خوارزمية وتدريبها وتقييمها ومراقبتها.</td></tr>
+<tr><th scope="row">المدخل الأساسي</th><td>قواعد ومنطق يحددهما المبرمج وخبراء المجال.</td><td>أمثلة وخصائص، وتسميات صحيحة في حالة التعلم بإشراف.</td></tr>
+<tr><th scope="row">الجهد</th><td>قد يكون قليلًا في البداية إذا كانت القواعد بسيطة؛ ويزيد عند توسع الاستثناءات وتغيرها.</td><td>يتطلب جهدًا لجمع البيانات وتنظيفها وتقييم النموذج؛ وقد يقلل كتابة القواعد اليدوية التفصيلية.</td></tr>
+<tr><th scope="row">الاعتماد على البيانات</th><td>لا يتطلب بيانات تدريب بالمعنى المعتاد، لكنه يحتاج أمثلة للاختبار والتحقق.</td><td>يعتمد على بيانات مناسبة، وتؤثر جودتها وتمثيلها وتسمياتها في الأداء.</td></tr>
+<tr><th scope="row">التكيف مع أنماط جديدة</th><td>يحتاج غالبًا إلى مراجعة القواعد وتحديثها يدويًا.</td><td>قد يتعلم أنماطًا جديدة عند توافر بيانات حديثة وإعادة تدريب وتقييم مناسبة.</td></tr>
+<tr><th scope="row">الدقة</th><td>قد يكون دقيقًا جدًا عندما تكون القواعد واضحة ومستقرة؛ وقد يفشل أمام الحالات غير المتوقعة.</td><td>تُقاس على بيانات مستقلة؛ ولا يوجد ضمان أنه أدق في كل مشكلة.</td></tr>
+<tr><th scope="row">قابلية التفسير</th><td>يمكن تتبع مسار القرار إلى الشروط التي تحققت.</td><td>تختلف باختلاف النموذج؛ بعض النماذج بسيطة نسبيًا، وبعضها أعقد في التفسير.</td></tr>
+<tr><th scope="row">الصيانة</th><td>تحديث القواعد ومراجعة تعارضاتها واستثناءاتها.</td><td>مراقبة تغير البيانات والأداء وإعادة التدريب عند الحاجة.</td></tr>
+<tr><th scope="row">متى يناسب؟</th><td>عندما تكون السياسات محددة وقليلة التغير وقابلة للتحويل إلى قواعد.</td><td>عندما توجد أنماط يصعب كتابتها يدويًا وتتوفر بيانات كافية وملائمة.</td></tr>
+</tbody></table></div></section>
+
+<section class="content-section"><span class="kicker">02 / THE ROLE SHIFT</span><h2>كيف يتغير عمل المبرمج؟</h2><div class="grid two"><div class="card"><span class="pill">TRADITIONAL</span><h3>المبرمج يكتب منطق القرار</h3><div class="flow"><div class="flow-node">المشكلة</div><span class="flow-arrow">←</span><div class="flow-node">قواعد يدوية</div><span class="flow-arrow">←</span><div class="flow-node">النتيجة</div></div><p class="spaced">يحدد الخصائص والحدود والشروط والاستثناءات، ويكتبها في صورة تعليمات صريحة قابلة للتنفيذ.</p></div><div class="card"><span class="pill primary">MACHINE LEARNING</span><h3>المبرمج يبني عملية التعلم</h3><div class="flow"><div class="flow-node">المشكلة</div><span class="flow-arrow">←</span><div class="flow-node">بيانات + تدريب</div><span class="flow-arrow">←</span><div class="flow-node">نموذج</div></div><p class="spaced">يحدد الهدف والبيانات والتمثيل والخوارزمية ومقاييس التقييم، ثم يراجع الأخطاء ويتابع النموذج.</p></div></div></section>
+
+<section class="content-section"><span class="kicker">03 / INTERPRETING THE METRICS</span><h2>الدقة ليست كل شيء</h2><p>في فلترة البريد، قد يكون تصنيف رسالة سليمة كبريد مزعج أكثر ضررًا من السماح برسالة دعائية عادية بالمرور، بينما قد يكون تفويت رسالة تصيد خطيرًا أيضًا. لذلك يجب تحديد تكلفة كل نوع خطأ واختيار المقاييس المناسبة بدل الاكتفاء بنسبة Accuracy.</p><div class="grid three"><article class="card"><h3>False Positive</h3><p>حجب رسالة سليمة بالخطأ؛ يؤثر في وصول رسائل مهمة.</p></article><article class="card"><h3>False Negative</h3><p>مرور رسالة مزعجة أو احتيالية؛ قد يعرض المستخدم للخطر.</p></article><article class="card"><h3>Precision & Recall</h3><p>تساعدان على فهم جودة إشارات Spam ومدى اكتشاف الرسائل المزعجة الفعلية.</p></article></div></section>
+
+<section class="content-section"><span class="kicker">04 / OPTIONAL SURVEY</span><h2>استطلاع اختياري عن استخدام GenAI</h2><p>هذا الاستطلاع مكمل للمشروع وليس جزءًا لازمًا من البرهان العلمي. لا يطلب اسمًا أو بريدًا أو أي معلومة شخصية، وتُحفظ الإجابة محليًا على الجهاز الذي أجاب منه المستخدم فقط.</p><form class="interactive" data-survey-form><fieldset><legend class="field-label">هل استخدمت أداة ذكاء اصطناعي توليدي مثل ChatGPT أو Gemini أو Copilot؟</legend><div class="quiz-options spaced"><label class="quiz-option"><input type="radio" name="ai-use" value="often"> نعم، بشكل متكرر</label><label class="quiz-option"><input type="radio" name="ai-use" value="sometimes"> نعم، أحيانًا</label><label class="quiz-option"><input type="radio" name="ai-use" value="once"> جرّبتها مرة أو مرات قليلة</label><label class="quiz-option"><input type="radio" name="ai-use" value="never"> لا، لم أستخدمها</label></div></fieldset><div class="hero-actions"><button class="btn" type="submit">إرسال الإجابة التجريبية</button></div><p class="small-note" data-survey-result aria-live="polite">لن يتم إرسال إجابتك إلى خادم أو مشاركتها خارج هذا المتصفح.</p></form></section>
+
+<section class="content-section"><span class="kicker">05 / RESEARCH ANSWER</span><h2>الإجابة المرحلية عن سؤال البحث</h2><div class="card"><p class="lead">يتغير دور المبرمج بدرجة واضحة في طبيعة المهام والمدخلات: ففي البرمجة التقليدية يصوغ القواعد التي تحدد القرار مباشرة، بينما في التعلم الآلي يصمم عملية التعلم من البيانات ويهتم بجودتها وتقييم النموذج ومراقبته. لكن في الحالتين يظل المبرمج مسؤولًا عن فهم المشكلة وصحة النظام وحدود استخدامه.</p></div><div class="hero-actions"><a class="btn" href="genai.html">التالي: GenAI والهلوسة ←</a><a class="btn secondary" href="../index.html">العودة للرئيسية</a></div></section>
+
+
+<section class="content-section"><span class="kicker">SECTION SOURCES</span><h2>مصادر المقارنة</h2><div class="tag-row"><a class="pill" href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener noreferrer">Google — ML Concepts ↗</a><a class="pill" href="https://archive.ics.uci.edu/dataset/94/spambase" target="_blank" rel="noopener noreferrer">UCI — Spam Classification Dataset ↗</a><a class="pill" href="references.html">مكتبة المراجع كاملة ↗</a></div></section>
+
+<label class="complete-toggle"><input type="checkbox" data-complete-page><span data-complete-label>علّم هذا القسم كمكتمل</span></label>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">AI</span><span>AI HIERARCHY<small>LEARN • COMPARE • VERIFY</small></span></a><p>مشروع تعليمي يشرح تطور دور المبرمج من كتابة القواعد الصريحة إلى بناء نماذج التعلم الآلي واستخدام الذكاء الاصطناعي التوليدي، مع مثال موحد هو تصنيف البريد المزعج.</p></div>
+      <div class="footer-links"><a href="ai.html">البرمجة التقليدية</a><a href="ml.html">التعلم الآلي</a><a href="dl.html">التعلم العميق</a><a href="comparison.html">المقارنة</a><a href="genai.html">GenAI والهلوسة</a><a href="references.html">المراجع</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 AI Hierarchy — مشروع تعليمي مدرسي</span><span>HTML · CSS · JavaScript · لا يتطلب حسابًا أو بيانات شخصية</span></div>
+  </div>
+</footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

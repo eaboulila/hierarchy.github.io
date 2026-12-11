@@ -1,0 +1,8 @@
+/* Additional layout refinements for wide screens and print */
+@media (min-width:1400px) { .container { width:min(var(--max),calc(100% - 64px)); } }
+@media print {
+  :root { color-scheme:light;--bg:#fff;--text:#111;--muted:#333;--surface:#fff;--surface-solid:#fff;--line:#ddd; }
+  body { background:#fff!important;color:#111!important; }.site-header,.footer,.hero-actions,.icon-btn,.menu-toggle,.progress-track,.search-panel,.complete-toggle { display:none!important; }
+  .hero,.card,.interactive,.diagram-panel,.source-item { box-shadow:none!important;break-inside:avoid; }.page-shell { padding:0; }.container { width:100%; }
+  a { color:#111;text-decoration:underline; }
+}
